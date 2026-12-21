@@ -321,7 +321,7 @@
   "ui.downloading_37b3455": "Pobieranie",
   "ui.downloads_d5fdc1a": "Pobieranie",
   "ui.driver_cache_limit_gib_acf77d9": "Limit pamięci podręcznej (GiB)",
-  "ui.dualsense_compatibility_mode_666f577": "Tryb zgodności DualSense",
+  "ui.dualsense_compatibility_mode_666f577": "Tryb zgodności z DualSense",
   "ui.enable_mangohud_dcae6c8": "Włącz MangoHud",
   "ui.estimated_space_040a03c": "Szacowana ilość miejsca",
   "ui.executable_72cd8a6": "Plik wykonywalny",
@@ -644,7 +644,7 @@
   "ui.store_id_4a3eac6": "Identyfikator sklepu",
   "ui.store_id_638db03": "· Identyfikator sklepu",
   "ui.store_id_884e198": "Identyfikator w Sklepie: {{name}}",
-  "ui.store_page_9c667df": "Strona Sklepu",
+  "ui.store_page_9c667df": "Strona sklepu",
   "ui.stored_1afc73e": "ZAPISANE",
   "ui.subscription_verified_a950738": "Subskrypcja zweryfikowana {{date}}",
   "ui.system_keyring_945024c": "Systemowy magazyn kluczy",
@@ -1797,5 +1797,7 @@
   "native.change_shortcut_908fd5139a": "Zmień skrót",
   "native.new_xbox_message_bfb8d5e211": "Nowa wiadomość Xbox",
   "native.decline_friend_request_c1c04cb0a3": "Odrzuć zaproszenie do znajomych",
-  "native.start_or_join_an_online_lobby_to_enable_5e8428a262": "Utwórz poczekalnię online lub dołącz do niej, aby móc wysyłać zaproszenia."
+  "native.start_or_join_an_online_lobby_to_enable_5e8428a262": "Utwórz poczekalnię online lub dołącz do niej, aby móc wysyłać zaproszenia.",
+  "auth.sign_out_unknown_help": "Aktywne konta zostaną wylogowane. Zapisane konta Sklepu mogą pozostać dostępne. Rejestracja urządzenia i uprawnienia offline pozostaną bez zmian.",
+  "auth.sign_out_active_help": "Aktywne konta Sklepu i konta graczy zostaną wylogowane. Zapisane konta Sklepu pozostaną dostępne, dopóki nie usuniesz ich z listy. Rejestracja urządzenia i uprawnienia offline pozostaną bez zmian."
 }
